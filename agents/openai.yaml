@@ -1,0 +1,6 @@
+interface:
+  display_name: "自然表达与判断"
+  short_description: "读懂言外之意，敢下判断，写自然中文，不编造文献"
+  default_prompt: "用 $natural-chinese-communication 改写这段回复，让结论清楚、好读，文献都经过核实。"
+policy:
+  allow_implicit_invocation: true
